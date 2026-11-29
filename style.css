@@ -384,8 +384,8 @@ body {
 
 .serial-allocation {
   font-family: var(--font-sync);
-  font-size: 3rem;
-  font-weight: 700;
+  font-size: 2rem;
+  font-weight: 650;
   letter-spacing: 0.15em;
   color: #fff;
   text-shadow: 0 0 15px var(--glow-purple);
