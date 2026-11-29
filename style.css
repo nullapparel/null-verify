@@ -386,7 +386,7 @@ body {
   font-family: var(--font-sync);
   font-size: 2rem;
   font-weight: 700;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.15em;
   color: #fff;
   text-shadow: 0 0 15px var(--glow-purple);
 }
